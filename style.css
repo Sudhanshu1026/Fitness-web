@@ -1,0 +1,659 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.loading {
+    height: 100vh;
+    width: 100vw;
+    background-color: black;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+#icon_dumble {
+    color: white;
+}
+
+.main {
+    opacity: 0;
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    background-color: black;
+}
+
+nav {
+    width: 100vw;
+    height: 10vh;
+    padding-inline: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(0, 0, 0);
+}
+
+.nav_continer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3vw;
+
+}
+
+.nav_continer a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: 0.9vw;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+}
+
+.nav_content {
+    overflow: hidden;
+}
+
+
+.nav_hover {
+    position: relative;
+    width: 100%;
+    height: 1px;
+    left: -100%;
+    background-color: white;
+    transition: all ease-in-out 0.3s;
+}
+
+.nav_content:hover {
+    .nav_hover {
+        left: 0;
+    }
+}
+
+nav p {
+    font-family: 'Bebas Neue', sans-serif;
+    font-weight: 700;
+    font-size: 2.5vw;
+    color: white;
+}
+
+nav i {
+    color: white;
+}
+
+.lan_main_text {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background-color: black;
+}
+
+.home_video_cie {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    object-fit: cover;
+    opacity: 0.15;
+}
+
+.lan_main_text .lan_text_main {
+    position: absolute;
+    color: white;
+    top: 38%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.lan_main_text .lan_text_main p:nth-child(1) {
+    font-size: 7vw;
+    white-space: nowrap;
+    color: white;
+    font-family: 'Bebas Neue', sans-serif;
+}
+
+.lan_main_text .lan_text_main p:nth-child(2) {
+    font-size: 0.9vw;
+    font-family: 'Bebas Neue', sans-serif;
+}
+
+.lan_main_text .button {
+    position: absolute;
+    top: 70%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100px;
+    height: 40px;
+    border-radius: 10px;
+    border: 1px solid white;
+    background-color: transparent;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.start_txt {
+    transition: 0.5s;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 14px;
+}
+
+.btn_hover {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 100%;
+    background-color: white;
+    transition: 0.5s;
+}
+
+.button:hover {
+    .btn_hover {
+        top: 0;
+    }
+
+    .start_txt {
+        color: black;
+        z-index: 1;
+    }
+}
+
+
+
+/* ..........ABOUT US PAGE SECTION..........  */
+
+
+.partner_main {
+    width: 100%;
+    min-height: 120vh;
+    background-color: #333;
+    position: relative;
+}
+
+.partners_first {
+    width: 100%;
+    position: relative;
+    white-space: nowrap;
+    height: 150px;
+}
+
+.partners_first .span_11 {
+    display: inline-block;
+    font-size: 8vw;
+    color: white;
+    font-family: 'Anton', sans-serif;
+    margin-inline: 7px;
+}
+
+.partners_first .span_22 {
+    display: inline-block;
+    font-size: 8vw;
+    color: #333;
+    font-family: 'Anton', sans-serif;
+    margin-inline: 7px;
+    -webkit-text-stroke: 1px white;
+}
+
+.partners_second {
+    height: calc(120vh - 150px);
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    justify-content: space-around;
+    align-items: center;
+}
+
+
+
+
+
+
+
+.com_box {
+    position: relative;     /* required for overlay positioning */
+    transition: transform 0.45s cubic-bezier(.2,.9,.2,1), box-shadow 0.35s;
+    transform-origin: center;
+    cursor: pointer;
+    overflow: hidden; /* ensure image / overlay clip */
+}
+
+/* image: smooth scale on hover */
+.com_box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s ease, filter 0.45s ease;
+    transform-origin: center;
+    will-change: transform;
+}
+
+/* overlay that grows from bottom (initially hidden) */
+.com_box .overlay {
+    position: absolute;
+    left: 0;
+    bottom: 0;                
+    width: 100%;
+    height: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; /* pushes text TO THE BOTTOM */
+    align-items: center;       /* centers text horizontally */
+    text-align: center;
+    padding: 20px;
+    background: linear-gradient(
+        to top,
+        rgba(0,0,0,0.65),
+        rgba(0,0,0,0.05)
+    );
+    transition: height 0.45s ease;
+    box-sizing: border-box;
+    z-index: 5;
+}
+
+/* reveal overlay and slightly scale/raise card on hover */
+.partner_achiv .com_box:hover .overlay,
+.com_box:hover .overlay {
+    height: 100%;
+}
+
+.partner_achiv .com_box:hover img,
+.com_box:hover img {
+    transform: scale(1.08);
+}
+
+/* lift the whole partner container on hover for micro interaction */
+.partner_achiv:hover .com_box,
+.com_box:hover {
+    transform: translateY(-12px) scale(1.01);
+    box-shadow: 0 12px 40px rgba(0,0,0,0.45);
+}
+
+/* style overlay text (you can adjust sizes) */
+.com_box .overlay h5 {
+    margin: 8px 0;
+    font-weight: 800;
+    font-size: 1.4rem;
+    color: #ffffff;          /* bright white */
+    text-shadow: 0 0 6px rgba(0,0,0,0.4);
+    letter-spacing: 0.5px;
+}
+
+.com_box .overlay p {
+    margin: 10px 0 0;
+    font-weight: 600;
+    font-size: 1rem;
+    color: #f2faff;         /* very light bluish white */
+    text-align: center;
+    line-height: 1.5;
+    padding: 0 8px;
+    text-shadow: 0 0 4px rgba(0,0,0,0.35);
+}
+
+/* small badge change on hover (optional) */
+.partner_text { transition: color 0.35s ease; }
+.partner_achiv:hover .partner_text { color: #f0f8ff; }
+
+/* Responsive: reduce image height and hide overlay details on very narrow screens */
+@media (max-width: 600px) {
+    .com_box { height: 260px; }
+    .com_box .overlay p { display: none; } /* keep overlay simple on phones */
+}
+
+/* Fix the nav hover previously written with nested syntax */
+.nav_content:hover .nav_hover {
+    left: 0;
+}
+
+/* Fix the button hover nested syntax */
+.button:hover .btn_hover {
+    top: 0;
+}
+.button:hover .start_txt {
+    color: black;
+    z-index: 1;
+}
+
+
+
+
+
+
+/* ..........MEMBERSHIP PLAN PAGE CSS..........  */
+
+
+
+.membership_main {
+    height: 110vh;
+    width: 100%;
+    background-color: #222;
+    position: relative;
+    padding: 4.5vh 4.2vw;
+}
+
+.membership_main h1 {
+    color: white;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 4.6vmax;
+    margin-top: 1vmax;
+    margin-bottom: 3.5vmax;
+}
+
+.membership_main h1 span {
+    color: #F6BA53;
+}
+
+.member_plan {
+    position: relative;
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+.member_plan a {
+    position: relative;
+    height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-decoration: none;
+    color: white;
+    font-family: monospace;
+    border-top: 2px solid white;
+    padding: 0 3px;
+}
+
+.member_plan a h4 {
+    width: 30%;
+    font-size: 1.5vmax;
+    position: relative;
+    z-index: 99;
+    transition: 0.8s;
+}
+
+.member_plan a h5 {
+    width: 30%;
+    font-size: 1.6vmax;
+    text-align: center;
+    position: relative;
+    z-index: 99;
+    transition: 0.8s;
+}
+
+.member_plan a h6 {
+    width: 30%;
+    font-size: 1.5vmax;
+    text-align: right;
+    position: relative;
+    z-index: 99;
+    transition: 0.8s;
+}
+
+.member_plan a .white_space {
+    position: absolute;
+    height: 100%;
+    width: 0%;
+    background-color: white;
+    transition: width cubic-bezier(0.19, 1, 0.22, 1) 1.3s;
+}
+
+.member_plan a:hover .white_space {
+    width: 100%;
+
+}
+
+.member_plan a:hover {
+    color: black;
+}
+
+
+
+
+
+
+
+
+
+/*..........ABOUT US PAGE CSS..........*/
+
+.about_us {
+    width: 100%;
+    height: 100vh;
+}
+
+.about_us_first {
+    width: 100%;
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow-y: hidden;
+    background-color: white;
+}
+
+.about_us_bottom {
+    width: 50px;
+    height: 1px;
+    align-self: baseline center;
+    background-color: black;
+    z-index: 9;
+}
+
+.about_us_first p {
+    height: auto;
+    overflow-y: hidden;
+    font-size: 50px;
+    font-family: 'Anton', sans-serif;
+    font-weight: 700;
+    color: black;
+}
+
+.about_us_second {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+}
+
+.about_us_logo {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.about_logo_continer {
+    width: 400px;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about_us_logo img {
+    width: 300px;
+}
+
+.about_us_text {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+}
+
+.about_us_text p {
+    font-size: 17px;
+    color: black;
+    max-width: 80%;
+    font-family: 'Bebas Neue', sans-serif;
+}
+
+
+/* ..........FOOTER SECTION CSS.......... */
+
+footer{
+    height: 20vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: monospace;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================
+   These are the changes Made : To giver hover & statue like effect to trainers picture.
+   ========================= */
+
+/* Ensure the parent wrapper's background color matches the page so edges blend */
+.partner_main,
+.partners_second,
+.partner_achiv,
+.com_box {
+  background: transparent !important;
+}
+
+/* 1) Bottom-center text: make it larger, bold and pinned to bottom center */
+/* Using your existing .partner_text markup; we force it to sit above the image. */
+.partner_achiv { position: relative; overflow: visible; }
+
+.partner_text {
+  position: absolute !important;
+  left: 50% !important;
+  bottom: 14px !important;                    /* distance from image bottom */
+  transform: translateX(-50%) translateY(0) !important;
+  width: calc(100% - 28px) !important;
+  max-width: 88% !important;
+  text-align: center !important;
+  z-index: 30 !important;
+  pointer-events: none !important;
+  opacity: 1 !important;                      /* visible by default */
+  transition: transform .28s ease, opacity .28s ease !important;
+  padding: 8px 10px !important;
+  border-radius: 10px !important;
+  background: linear-gradient(180deg, rgba(0,0,0,0.08), rgba(0,0,0,0.20)) !important;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.40) !important;
+  
+}
+
+/* Trainer name: bigger and bold */
+.partner_text .partner_text_main_01_02,
+.partner_text .partner_text_main_02,
+.partner_text .partner_text_main_03 {
+  margin: 0 !important;
+  font-weight: 800 !important;
+  color: #FFFFFF !important;              /* bright white */
+  font-size: 1.12rem !important;          /* increased size */
+  line-height: 1.05 !important;
+  letter-spacing: 0.2px !important;
+  text-shadow: 0 4px 12px rgba(0,0,0,0.6) !important;
+}
+
+/* Trainer sub-line: slightly larger than before */
+.partner_text .partner_text_main_01,
+.partner_text .partner_text_main_02,
+.partner_text .partner_text_main_03 {
+  margin: 6px 0 0 !important;
+  font-weight: 600 !important;
+  color: #dfeffc !important;             /* light blue white */
+  font-size: 0.98rem !important;
+  line-height: 1.2 !important;
+}
+
+/* 2) Remove any visual border/outline around images before & after hover */
+/* Force no border/outline and make the container background match body */
+.com_box,
+.com_box img,
+.partners_box_1, .partners_box_2, .partners_box_3 {
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;           /* remove any thin outlines */
+  background: transparent !important;
+}
+
+/* If a shadow is desired on hover, add a soft blurred shadow that blends */
+.partner_achiv:hover .com_box {
+  box-shadow: 0 14px 40px rgba(0,0,0,0.45) !important;
+  border: 0 !important;
+  outline: 0 !important;
+}
+
+/* Also remove any focus ring (keyboard focus or plugin interactions) */
+.com_box:focus,
+.com_box img:focus,
+.partners_box_1:focus,
+.partners_box_2:focus,
+.partners_box_3:focus {
+  outline: 0 !important;
+  box-shadow: none !important;
+  border: 0 !important;
+}
+
+/* For tilt / plugin generated borders, hide pseudo-element outlines too */
+.com_box::before,
+.com_box::after {
+  display: none !important;
+  content: none !important;
+}
+
+/* If the visible border is a 1px seam caused by image interpolation on certain backgrounds,
+   add a matching 1px inset border in the same color as the page background to hide seams. */
+.com_box {
+  box-sizing: border-box !important;
+  -webkit-backface-visibility: hidden !important;
+  -webkit-transform: translateZ(0) !important;
+}
+
+/* Page background color fallback: try to match the most likely page bg (adjust if needed) */
+:root { --fit-bg-color: #000000; } /* change this to your actual page background if different */
+.com_box { background-color: var(--fit-bg-color) !important; }
+
+/* Responsive tweak: slightly reduce text on smaller screens */
+@media (max-width: 640px) {
+  .partner_text .partner_text_main_01_02,
+  .partner_text .partner_text_main_02,
+  .partner_text .partner_text_main_03 {
+    font-size: 1.00rem !important;
+  }
+  .partner_text .partner_text_main_01,
+  .partner_text .partner_text_main_02,
+  .partner_text .partner_text_main_03 {
+    font-size: 0.92rem !important;
+  }
+}
+
+
+
+
+
+
+
+
