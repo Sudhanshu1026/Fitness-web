@@ -1,204 +1,372 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>FitHub</title>
-    <script src="https://kit.fontawesome.com/af1eacfefd.js" crossorigin="anonymous"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.css">
-</head>
+    <script
+      src="https://kit.fontawesome.com/af1eacfefd.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
 
-<body class="body">
-    <div class="main_continer">
-        <div class="loading"> <i class="fa-solid fa-dumbbell fa-2xl" id="icon_dumble"></i></div>
-        <div class="main">
-            <nav>
-                <p class="workut_hd" id="main_head_logo">FitHub</p>
-                <div class="nav_continer">
-                    <div class="nav_content">
-                        <a href="#">Home</a>
-                        <div class="nav_hover"></div>
-                    </div>
-                    <div class="nav_content">
-                        <a href="#">About Us</a>
-                        <div class="nav_hover"></div>
-                    </div>
-                    <div class="nav_content">
-                        <a href="#">Classes</a>
-                        <div class="nav_hover"></div>
-                    </div>
-                    <div class="nav_content">
-                        <a href="#">MemberShip</a>
-                        <div class="nav_hover"></div>
-                    </div>ss
-                </div>
-                <div class="nav_icon_main">
-                    <i class="fa-solid fa-dumbbell fa-2xl nav_icon"></i>
-                </div>
-            </nav>
-            <div class="lan_main_text">
-                <video autoplay loop class="home_video_cie" src="/gym_home.webm"></video>
-                <div class="lan_text_main">
-                    <p class="lets_start">Let's WorkOut</p>
-                    <p>With Us</p>
-                </div>
-                <div class="button">
-                    <p class="start_txt">Let's Start</p>
-                    <div class="btn_hover"></div>
-                </div>
+  <body class="body">
+    <div class="main_continer" data-scroll-container>
+      <div class="loading">
+        <i class="fa-solid fa-dumbbell fa-2xl" id="icon_dumble"></i>
+      </div>
+      <div class="main">
+        <nav>
+          <p class="workut_hd" id="main_head_logo">FitHub</p>
+          <div class="nav_continer">
+            <div class="nav_content">
+              <a data-target="home">Home</a>
+              <div class="nav_hover"></div>
+            </div>
+            <div class="nav_content">
+              <a data-target="membership-id">MemberShip</a>
+              <div class="nav_hover"></div>
             </div>
 
-
-
-            <!-- ..........OUR PARTNER SECTION HERE........... -->
-
-            <div class="partner_main">
-                <div class="partners_first">
-                    <span class="span_1 span_11"> OUR TRAINERS!</span>
-                    <span class="span_1 span_22"> OUR TRAINERS!</span>
-                    <span class="span_1 span_11"> OUR TRAINERS!</span>
-                    <span class="span_1 span_22"> OUR TRAINERS!</span>
-                    <span class="span_1 span_11"> OUR TRAINERS!</span>
-                    <span class="span_1 span_22"> OUR TRAINERS!</span>
-                </div>
-                <div class="partners_second">
-                    <div class="partners_continer_01 partner_achiv">
-                        <div class="partners_box_1 com_box " data-tilt data-tilt-scale="1.1" data-tilt data-tilt-glare
-                            data-tilt-max-glare="0.8">
-                            <img src="Trainer-01.png" alt="trainer">
-                        </div>
-                        <div class="partner_text">
-                            <p class="partner_text_main_01_02">Gaurav Taneja</p>
-                            <p class="partner_text_main_01">2019 Weight Lifting<br>Champion</p>
-                        </div>
-                    </div>
-                    <div class="partners_continer_02 partner_achiv">
-                        <div class="partners_box_2 com_box" data-tilt data-tilt-scale="1.1" data-tilt data-tilt-glare
-                            data-tilt-max-glare="0.8">
-                            <img src="Trainer-02.png" alt="trainer">
-                        </div>
-                        <div class="partner_text">
-                            <p class="partner_text_main_02">Saket Gokhale</p>
-                            <p class="partner_text_main_02">2022 BodyBuilding<br>Champion</p>
-                        </div>
-                    </div>
-                    <div class="partners_continer_03 partner_achiv">
-                        <div class="partners_box_3 com_box" data-tilt data-tilt-scale="1.1" data-tilt data-tilt-glare
-                            data-tilt-max-glare="0.8">
-                            <img src="Trainer-03.png" alt="trainer">
-                        </div>
-                        <div class="partner_text">
-                            <p class="partner_text_main_03">Namrata Purohit</p>
-                            <p class="partner_text_main_03">Professional Fitness <br>Coach</p>
-                        </div>
-                    </div>
-                </div>
+            <div class="nav_content">
+              <a data-target="classes-id">Classes</a>
+              <div class="nav_hover"></div>
             </div>
 
-
-
-            <div class="membership_main">
-                <h1>
-                    Best MemberShip <span>Plan</span> For You
-                </h1>
-                <div class="member_plan">
-                    <a href="">
-                        <h4>1/MONTH</h4>
-                        <h5>Basic Fitness</h5>
-                        <h6>Entry-level workouts</h6>
-                        <div class="white_space"></div>
-                    </a>
-                    <a href="">
-                        <h4>3/MONTH</h4>
-                        <h5>Silver Strength</h5>
-                        <h6>Moderate fitness package</h6>
-                        <div class="white_space"></div>
-                    </a>
-                    <a href="">
-                        <h4>6/MONTH</h4>
-                        <h5>Comprehensive health plan</h5>
-                        <h6>Entry-level workouts</h6>
-                        <div class="white_space"></div>
-                    </a>
-                    <a href="">
-                        <h4>8/MONTH</h4>
-                        <h5>Platinum Performance</h5>
-                        <h6>Top-tier fitness regimen</h6>
-                        <div class="white_space"></div>
-                    </a>
-                    <a href="">
-                        <h4>12/MONTH</h4>
-                        <h5>Flexible Access</h5>
-                        <h6>Customizable gym visits</h6>
-                        <div class="white_space"></div>
-                    </a>
-                    <a href="">
-                        <h4>16/MONTH</h4>
-                        <h5>Family Fitness</h5>
-                        <h6>Group membership option</h6>
-                        <div class="white_space"></div>
-                    </a>
-                    <a href="">
-                        <h4>LIFE TIME</h4>
-                        <h5>VIP Elite</h5>
-                        <h6>Exclusive fitness experience</h6>
-                        <div class="white_space"></div>
-                    </a>
-                </div>
+            <div class="nav_content">
+              <a data-target="Aboutus-id">About Us</a>
+              <div class="nav_hover"></div>
             </div>
 
-
-
-            <!-- ..........ABOUT US PAGE SECTION.......... -->
-
-            <div class="about_us">
-                <div class="about_us_first">
-                    <p class="about_main_txt">About Us</p>
-                    <div class="about_us_bottom"></div>
-                </div>
-                <div class="about_us_second">
-                    <div class="about_us_logo">
-                        <img class="main_about_logo" id="first" src="gym logo.png" alt="LOGO">
-                    </div>
-                    <div class="about_us_text">
-                        <p>India’s trusted destination for smart, science-based and result-driven fitness.
-At <b>FitHub</b>, we believe that fitness should be accessible, enjoyable, and truly transformational. That’s
- why we’ve built a platform powered by three of India’s most influential fitness experts — Gaurav Taneja, 
- Saket Gokhale, and Namrata Purohit.
-
- <br> 
- <br>
- <br>
- <b>FitHub</b> is where discipline meets transformation.
-</p>
-                    </div>
-                </div>
+            <div class="nav_content">
+              <a data-target="contact-id">Contact Us</a>
+              <div class="nav_hover"></div>
             </div>
-
-            <footer>
-                <h1>
-                    Created With 💖 By SUDHANSHU
-                </h1>
-            </footer>
-
+            ss
+          </div>
+          <div class="nav_icon_main">
+            <i class="fa-solid fa-dumbbell fa-2xl nav_icon"></i>
+          </div>
+        </nav>
+        <div class="lan_main_text" id="home">
+          <video
+            autoplay
+            loop
+            class="home_video_cie"
+            src="/gym_home.webm"
+          ></video>
+          <div class="lan_text_main">
+            <p class="lets_start">Let's WorkOut</p>
+            <p>With Us</p>
+          </div>
+          <div class="button" onclick="window.location.href='#membership-id'">
+            <p class="start_txt">Let's Start</p>
+            <div class="btn_hover"></div>
+          </div>
         </div>
+
+        <!-- ..........OUR PARTNER SECTION HERE........... -->
+
+        <div class="partner_main" id="Trainers-id">
+          <div class="partners_first">
+            <span class="span_1 span_11"> OUR TRAINERS!</span>
+            <span class="span_1 span_22"> OUR TRAINERS!</span>
+            <span class="span_1 span_11"> OUR TRAINERS!</span>
+            <span class="span_1 span_22"> OUR TRAINERS!</span>
+            <span class="span_1 span_11"> OUR TRAINERS!</span>
+            <span class="span_1 span_22"> OUR TRAINERS!</span>
+          </div>
+          <div class="partners_second">
+            <div class="partners_continer_01 partner_achiv">
+              <div
+                class="partners_box_1 com_box"
+                data-tilt
+                data-tilt-scale="1.1"
+                data-tilt
+                data-tilt-glare
+                data-tilt-max-glare="0.8"
+              >
+                <img src="Trainer-01.png" alt="trainer" />
+              </div>
+              <div class="partner_text">
+                <p class="partner_text_main_01_02">Gaurav Taneja</p>
+                <p class="partner_text_main_01">
+                  2019 Weight Lifting<br />Champion
+                </p>
+              </div>
+            </div>
+            <div class="partners_continer_02 partner_achiv">
+              <div
+                class="partners_box_2 com_box"
+                data-tilt
+                data-tilt-scale="1.1"
+                data-tilt
+                data-tilt-glare
+                data-tilt-max-glare="0.8"
+              >
+                <img src="Trainer-02.png" alt="trainer" />
+              </div>
+              <div class="partner_text">
+                <p class="partner_text_main_02">Saket Gokhale</p>
+                <p class="partner_text_main_02">
+                  2022 BodyBuilding<br />Champion
+                </p>
+              </div>
+            </div>
+            <div class="partners_continer_03 partner_achiv">
+              <div
+                class="partners_box_3 com_box"
+                data-tilt
+                data-tilt-scale="1.1"
+                data-tilt
+                data-tilt-glare
+                data-tilt-max-glare="0.8"
+              >
+                <img src="Trainer-03.png" alt="trainer" />
+              </div>
+              <div class="partner_text">
+                <p class="partner_text_main_03">Namrata Purohit</p>
+                <p class="partner_text_main_03">
+                  Professional Fitness <br />Coach
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="membership_main" id="membership-id">
+          <h1>Best MemberShip <span>Plan</span> For You</h1>
+          <div class="member_plan">
+            <a
+              href="membership-form.html"
+              onclick="localStorage.setItem('selectedPlan', this.innerText)"
+            >
+              <h4>1/MONTH</h4>
+              <h5>Basic Fitness</h5>
+              <h6>Entry-level workouts</h6>
+              <div class="white_space"></div>
+            </a>
+            <a
+              href="membership-form.html"
+              onclick="localStorage.setItem('selectedPlan', this.innerText)"
+            >
+              <h4>3/MONTH</h4>
+              <h5>Silver Strength</h5>
+              <h6>Moderate fitness package</h6>
+              <div class="white_space"></div>
+            </a>
+            <a
+              href="membership-form.html"
+              onclick="localStorage.setItem('selectedPlan', this.innerText)"
+            >
+              <h4>6/MONTH</h4>
+              <h5>Comprehensive health plan</h5>
+              <h6>Entry-level workouts</h6>
+              <div class="white_space"></div>
+            </a>
+            <a
+              href="membership-form.html"
+              onclick="localStorage.setItem('selectedPlan', this.innerText)"
+            >
+              <h4>8/MONTH</h4>
+              <h5>Platinum Performance</h5>
+              <h6>Top-tier fitness regimen</h6>
+              <div class="white_space"></div>
+            </a>
+            <a
+              href="membership-form.html"
+              onclick="localStorage.setItem('selectedPlan', this.innerText)"
+            >
+              <h4>12/MONTH</h4>
+              <h5>Flexible Access</h5>
+              <h6>Customizable gym visits</h6>
+              <div class="white_space"></div>
+            </a>
+            <a
+              href="membership-form.html"
+              onclick="localStorage.setItem('selectedPlan', this.innerText)"
+            >
+              <h4>16/MONTH</h4>
+              <h5>Family Fitness</h5>
+              <h6>Group membership option</h6>
+              <div class="white_space"></div>
+            </a>
+            <a
+              href="membership-form.html"
+              onclick="localStorage.setItem('selectedPlan', this.innerText)"
+            >
+              <h4>LIFE TIME</h4>
+              <h5>VIP Elite</h5>
+              <h6>Exclusive fitness experience</h6>
+              <div class="white_space"></div>
+            </a>
+          </div>
+        </div>
+
+        <!-- ..........CLASSES SECTION.......... -->
+
+        <div class="classes_main" id="classes-id">
+          <h1>Our <span>Classes</span></h1>
+
+          <div class="classes_list">
+            <div
+              class="class_row"
+              onclick="
+    localStorage.setItem('selectedClass', this.innerText);
+    window.location.href='membership-form.html';
+"
+            >
+              <h4>Strength Training</h4>
+              <h5>Build Muscle & Power</h5>
+              <h6>Mon • Wed • Fri</h6>
+              <div class="white_space"></div>
+            </div>
+
+            <div
+              class="class_row"
+              onclick="
+    localStorage.setItem('selectedClass', this.innerText);
+    window.location.href='membership-form.html';
+"
+            >
+              <h4>HIIT</h4>
+              <h5>High Intensity Fat Burn</h5>
+              <h6>Tue • Thu • Sat</h6>
+              <div class="white_space"></div>
+            </div>
+
+            <div
+              class="class_row"
+              onclick="
+    localStorage.setItem('selectedClass', this.innerText);
+    window.location.href='membership-form.html';
+"
+            >
+              <h4>Yoga Flow</h4>
+              <h5>Flexibility & Mindfulness</h5>
+              <h6>Daily Morning</h6>
+              <div class="white_space"></div>
+            </div>
+
+            <div
+              class="class_row"
+              onclick="
+    localStorage.setItem('selectedClass', this.innerText);
+    window.location.href='membership-form.html';
+"
+            >
+              <h4>Cross Training</h4>
+              <h5>Full Body Conditioning</h5>
+              <h6>Mon • Thu</h6>
+              <div class="white_space"></div>
+            </div>
+
+            <div
+              class="class_row"
+              onclick="
+    localStorage.setItem('selectedClass', this.innerText);
+    window.location.href='membership-form.html';
+"
+            >
+              <h4>Cardio Blast</h4>
+              <h5>Endurance & Stamina</h5>
+              <h6>Evenings</h6>
+              <div class="white_space"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ..........ABOUT US PAGE SECTION.......... -->
+
+        <div class="about_us" id="Aboutus-id">
+          <div class="about_us_first">
+            <p class="about_main_txt">About Us</p>
+            <div class="about_us_bottom"></div>
+          </div>
+          <div class="about_us_second">
+            <div class="about_us_logo">
+              <img
+                class="main_about_logo"
+                id="first"
+                src="gym logo.png"
+                alt="LOGO"
+              />
+            </div>
+            <div class="about_us_text">
+              <p>
+                India’s trusted destination for smart, science-based and
+                result-driven fitness. At <b>FitHub</b>, we believe that fitness
+                should be accessible, enjoyable, and truly transformational.
+                That’s why we’ve built a platform powered by three of India’s
+                most influential fitness experts — Gaurav Taneja, Saket Gokhale,
+                and Namrata Purohit.
+
+                <br />
+                <br />
+                <br />
+                <b>FitHub</b> is where discipline meets transformation.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ..........CONTACT US FORM SECTION.......... -->
+
+        <div class="contact_main" id="contact-id">
+          <h1>Contact <span>Us</span></h1>
+
+          <div class="contact_form_wrapper">
+            <form class="contact_form">
+              <div class="form_row">
+                <input type="text" placeholder="Your Name" required />
+              </div>
+
+              <div class="form_row">
+                <input type="email" placeholder="Email Address" required />
+              </div>
+
+              <div class="form_row">
+                <input type="text" placeholder="Phone Number" />
+              </div>
+
+              <div class="form_row">
+                <textarea rows="4" placeholder="Your Message"></textarea>
+              </div>
+
+              <div class="form_btn">
+                <p>Send Message</p>
+                <div class="btn_hover"></div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <footer>
+          <h1>Created With 💖 By SUDHANSHU</h1>
+        </footer>
+      </div>
     </div>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"
-        integrity="sha512-16esztaSRplJROstbIIdwX3N97V1+pZvV33ABoG1H2OyTttBxEGkTsoIVsiP1iaTtM8b3+hu2kB6pQ4Clr5yug=="
-        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"
-        integrity="sha512-Ic9xkERjyZ1xgJ5svx3y0u3xrvfT/uPkV99LBwe68xjy/mGtO+4eURHZBW2xW4SZbFrF1Tf090XqB+EVgXnVjw=="
-        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-    <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.js"></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"
+      integrity="sha512-16esztaSRplJROstbIIdwX3N97V1+pZvV33ABoG1H2OyTttBxEGkTsoIVsiP1iaTtM8b3+hu2kB6pQ4Clr5yug=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"
+      integrity="sha512-Ic9xkERjyZ1xgJ5svx3y0u3xrvfT/uPkV99LBwe68xjy/mGtO+4eURHZBW2xW4SZbFrF1Tf090XqB+EVgXnVjw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
     <script src="vanilla-tilt.js"></script>
     <script src="script.js"></script>
-
-</body>
-
+  </body>
 </html>

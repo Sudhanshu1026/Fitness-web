@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>FitHub | Membership Registration</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body style="background: #222">
+    <!-- ================= MEMBERSHIP FORM ================= -->
+
+    <div class="membership_form_main">
+      <h1>Membership <span>Registration</span></h1>
+
+      <form class="membership_form">
+        <!-- PERSONAL DETAILS -->
+        <h2>Personal Details</h2>
+        <div class="form_grid">
+          <input type="text" id="name" placeholder="Full Name" required />
+          <input type="number" id="age" placeholder="Age" required />
+          <input type="text" id="phone" placeholder="Phone Number" required />
+          <input type="email" id="email" placeholder="Email Address" />
+        </div>
+
+        <!-- BODY MEASUREMENTS -->
+        <h2>Body Measurements</h2>
+        <div class="form_grid">
+          <input type="number" placeholder="Height (cm)" />
+          <input type="number" placeholder="Weight (kg)" />
+          <select>
+            <option value="">Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+          </select>
+          <input type="number" placeholder="BMI (optional)" />
+        </div>
+
+        <!-- FITNESS GOALS -->
+        <h2>Fitness Goals</h2>
+        <div class="form_grid">
+          <select>
+            <option value="">Primary Goal</option>
+            <option>Weight Loss</option>
+            <option>Muscle Gain</option>
+            <option>Strength</option>
+            <option>General Fitness</option>
+          </select>
+
+          <select>
+            <option value="">Experience Level</option>
+            <option>Beginner</option>
+            <option>Intermediate</option>
+            <option>Advanced</option>
+          </select>
+        </div>
+
+        <!-- AUTO SELECTED -->
+        <h2>Selected Plan</h2>
+        <input type="text" id="selectedPlan" readonly />
+
+        <h2>Membership Fees</h2>
+        <input
+          type="text"
+          id="selectedPrice"
+          placeholder="Amount Payable (₹)"
+          readonly
+        />
+
+        <h2>Selected Class / Shift</h2>
+        <input type="text" id="selectedClass" readonly />
+
+        <!-- PAYMENT -->
+        <h2>Payment</h2>
+        <div class="payment_box">
+          <p>Scan QR & Pay</p>
+          <img src="Payment QR.jpeg" alt="QR Code" />
+        </div>
+
+        <div class="form_grid">
+          <input type="text" id="txnId" placeholder="Transaction ID" />
+          <input type="file" id="paymentProof" accept="image/*" />
+        </div>
+
+        <!-- SUBMIT -->
+        <button type="button" id="submitBtn" class="form_btn disabled">
+          <p>Verify & Submit</p>
+          <div class="btn_hover"></div>
+        </button>
+      </form>
+    </div>
+
+    <!-- Script -->
+    <script src="membership-form.js"></script>
+  </body>
+</html>
