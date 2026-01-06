@@ -64,20 +64,41 @@
           </select>
         </div>
 
-        <!-- AUTO SELECTED -->
-        <h2>Selected Plan</h2>
-        <input type="text" id="selectedPlan" readonly />
+        <!-- MEMBERSHIP PLAN -->
+        <h2>Select Membership Plan</h2>
+        <select id="selectedPlan">
+          <option value="">Choose Plan</option>
+          <option value="1/MONTH">1 Month – Basic Fitness</option>
+          <option value="3/MONTH">3 Month – Silver Strength</option>
+          <option value="6/MONTH">6 Month – Comprehensive Plan</option>
+          <option value="8/MONTH">8 Month – Platinum Performance</option>
+          <option value="12/MONTH">12 Month – Flexible Access</option>
+          <option value="16/MONTH">16 Month – Family Fitness</option>
+          <option value="LIFE TIME">Lifetime – VIP Elite</option>
+        </select>
 
-        <h2>Membership Fees</h2>
-        <input
-          type="text"
-          id="selectedPrice"
-          placeholder="Amount Payable (₹)"
-          readonly
-        />
+       <!-- PRICE -->
+<h2>Membership Fees</h2>
+<input type="text" id="selectedPrice" readonly>
 
-        <h2>Selected Class / Shift</h2>
-        <input type="text" id="selectedClass" readonly />
+        <!-- CLASS / SHIFT -->
+        <h2>Select Class / Shift</h2>
+        <select id="selectedClass">
+          <option value="">Choose Class</option>
+          <option value="Strength Training (Mon • Wed • Fri)">
+            Strength Training (Mon • Wed • Fri)
+          </option>
+          <option value="HIIT (Tue • Thu • Sat)">HIIT (Tue • Thu • Sat)</option>
+          <option value="Yoga Flow (Daily Morning)">
+            Yoga Flow (Daily Morning)
+          </option>
+          <option value="Cross Training (Mon • Thu)">
+            Cross Training (Mon • Thu)
+          </option>
+          <option value="Cardio Blast (Evenings)">
+            Cardio Blast (Evenings)
+          </option>
+        </select>
 
         <!-- PAYMENT -->
         <h2>Payment</h2>

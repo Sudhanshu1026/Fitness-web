@@ -1,3 +1,8 @@
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -239,7 +244,7 @@ nav i {
   color: black;
 }
 
-/* ..........ABOUT US PAGE SECTION..........  */
+/* ..........TRAINERS SECTION..........  */
 
 .partner_main {
   width: 100%;
@@ -275,11 +280,11 @@ nav i {
 .partners_second {
   height: calc(120vh - 150px);
   width: 100%;
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
   gap: 50px;
-  justify-content: space-around;
   align-items: center;
+  justify-items: center;
 }
 
 .com_box {
@@ -555,6 +560,17 @@ nav i {
   font-family: "Bebas Neue", sans-serif;
 }
 
+
+.about_heading {
+  color: #222;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 4.6vmax;
+}
+
+.about_heading span {
+  color: #f6ba53;
+}
+
 /* ..........CONTACT US FORM SECTION CSS.......... */
 
 .contact_main {
@@ -562,7 +578,7 @@ nav i {
   width: 100vw;
   background-color: #222;
   padding: 4.5vh 4.2vw;
-
+  
   position: relative;
   left: 50%;
   right: 50%;

@@ -9,27 +9,38 @@ const planPrices = {
     "LIFE TIME": 25000
 };
 
+const selectedPlan = document.getElementById("selectedPlan");
+const selectedClass = document.getElementById("selectedClass");
+const selectedPrice = document.getElementById("selectedPrice");
+
 
 // Load selected plan / class
 window.addEventListener("load", () => {
-    const planText = localStorage.getItem("selectedPlan");
-    const classText = localStorage.getItem("selectedClass");
+    const storedPlan = localStorage.getItem("selectedPlan");
+    const storedClass = localStorage.getItem("selectedClass");
 
-    if (planText) {
-        selectedPlan.value = planText;
-
-        // Extract plan key (1/MONTH, 3/MONTH etc.)
+    if (storedPlan) {
         const planKey = Object.keys(planPrices).find(key =>
-            planText.includes(key)
+            storedPlan.includes(key)
         );
-
         if (planKey) {
+            selectedPlan.value = planKey;
             selectedPrice.value = "₹ " + planPrices[planKey];
         }
     }
 
-    if (classText) {
-        selectedClass.value = classText;
+    if (storedClass) {
+        selectedClass.value = storedClass;
+    }
+});
+
+selectedPlan.addEventListener("change", () => {
+    const planKey = selectedPlan.value;
+
+    if (planPrices[planKey]) {
+        selectedPrice.value = "₹ " + planPrices[planKey];
+    } else {
+        selectedPrice.value = "";
     }
 });
 
@@ -50,11 +61,16 @@ txn.addEventListener('input', checkPayment);
 proof.addEventListener('change', checkPayment);
 
 // WhatsApp submit
-submitBtn.addEventListener('click', () => {
+submitBtn.addEventListener("click", () => {
     const userName = document.getElementById("name").value;
 
     if (!userName.trim()) {
         alert("Please enter your name");
+        return;
+    }
+
+    if (!selectedPlan.value || !selectedClass.value) {
+        alert("Please select membership plan and class");
         return;
     }
 
@@ -63,7 +79,7 @@ submitBtn.addEventListener('click', () => {
 New Membership Registration ✅
 
 Name: ${userName}
-Plan: ${selectedPlan.value}
+Plan: ${selectedPlan.options[selectedPlan.selectedIndex].text}
 Class / Shift: ${selectedClass.value}
 Amount Paid: ${selectedPrice.value}
 Transaction ID: ${txn.value}
