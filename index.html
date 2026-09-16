@@ -365,7 +365,62 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     ></script>
+
+<div class="fithub-chatbot">
+
+  <!-- Floating Chat Button -->
+  <button id="chatbot-toggle" class="chatbot-toggle">
+    <i class="fa-solid fa-comments"></i>
+  </button>
+
+  <!-- Chat Window -->
+  <div id="chatbot-window" class="chatbot-window">
+
+    <div class="chatbot-header">
+      <div>
+        <div class="chatbot-title">
+
+  <div class="chatbot-avatar">
+    <img src="gym logo.png" alt="FitHub">
+  </div>
+
+  <div>
+    <h3>FitHub Assistant</h3>
+
+    <span>
+      <i class="online-dot"></i>
+      Online
+    </span>
+  </div>
+
+</div>
+      </div>
+
+      <button id="chatbot-close" class="chatbot-close">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <div id="chatbot-messages" class="chatbot-messages">
+
+      <div class="bot-message">
+        👋 Hi! Welcome to FitHub.
+        <br><br>
+        Choose a question below and I'll help you with FitHub-related information.
+      </div>
+
+    </div>
+
+    <div id="chatbot-options" class="chatbot-options">
+      <!-- Questions will be added by chatbot.js -->
+    </div>
+
+  </div>
+
+</div>
+
     <script src="vanilla-tilt.js"></script>
     <script src="script.js"></script>
+    <script src="chatbot.js"></script>
   </body>
 </html>
